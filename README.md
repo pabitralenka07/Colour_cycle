@@ -8,7 +8,7 @@
 ![GUI](https://img.shields.io/badge/GUI-Tkinter-2B5B84?style=for-the-badge)
 ![Dependencies](https://img.shields.io/badge/Dependencies-Zero%20External-brightgreen?style=for-the-badge)
 ![Tests](https://img.shields.io/badge/Tests-11%20Passing-success?style=for-the-badge)
-![License](https://img.shields.io/badge/License-TODO-lightgrey?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
 </div>
 
@@ -81,6 +81,7 @@ Color plays a major role in UI/UX design, yet understanding how individual red, 
 ```text
 Colour_cycle/
 ├── .gitignore                 # Ignores Python bytecode, caches, virtualenvs, and .DS_Store
+├── LICENSE                    # MIT License
 ├── README.md                  # Project documentation
 ├── color_cycle_app.py         # Tkinter GUI application (ColorCycleApp) and main() entry point
 ├── color_logic.py             # Pure validation, RGB/HSL conversion, and color-stepping functions
@@ -178,8 +179,8 @@ python3 -m unittest discover -s tests -v
 - [x] Per-component increments with `0.25s` default cycling interval
 - [x] `Start` / `Stop` toggle with automatic input locking while running
 - [x] Configurable cycle interval & HSL color format support
+- [x] MIT License added
 - [ ] **TODO:** Add application screenshots / demo GIF to `README.md`
-- [ ] **TODO:** Add a `LICENSE` file
 - [ ] Optional preset color palettes and copy-to-clipboard button for the current CSS color code
 
 ---
@@ -198,7 +199,7 @@ Contributions, bug reports, and feature ideas are welcome!
 
 ## 📄 License
 
-> **TODO:** No `LICENSE` file is currently present in this repository. Add a `LICENSE` file (for example, MIT License) and update this section and the license badge at the top of `README.md`.
+Distributed under the **MIT License**. See [LICENSE](LICENSE) for full details.
 
 ---
 
